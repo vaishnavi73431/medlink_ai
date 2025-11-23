@@ -1,0 +1,8 @@
+{
+  "name": "MedLinkAI",
+  "description": "A cozy strategy and simulation game where real-world health habits power your virtual life. Features AI coaching, image verification, and health quests.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
